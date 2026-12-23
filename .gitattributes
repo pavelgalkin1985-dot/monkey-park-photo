@@ -1,0 +1,5 @@
+*.html text eol=lf
+*.pdf binary
+*.woff2 binary
+*.webp binary
+*.txt text eol=lf
