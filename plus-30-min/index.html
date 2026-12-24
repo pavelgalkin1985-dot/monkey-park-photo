@@ -2,1231 +2,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Monkey Park · Фотосъёмка от 30 минут · Москва</title>
-  <meta name="description" content="42 фотографии с детских праздников в Monkey Park. От 30 минут за 3 500 ₽ до съёмки всего праздника.">
+  <meta name="description" content="42 фотографии с детских праздников в Monkey Park. От 30 минут за 4 000 ₽ до съёмки всего праздника.">
 
   <meta name="robots" content="noindex, noarchive, noimageindex">
 <meta name="referrer" content="no-referrer">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Monkey Park · Фотосъёмка от 30 минут · Москва">
-<meta property="og:description" content="42 фотографии с детских праздников в Monkey Park. От 30 минут за 3 500 ₽ до съёмки всего праздника.">
+<meta property="og:description" content="42 фотографии с детских праздников в Monkey Park. От 30 минут за 4 000 ₽ до съёмки всего праздника.">
 <meta property="og:url" content="https://pavelgalkin1985-dot.github.io/monkey-park-photo/plus-30-min/">
 <meta property="og:image" content="https://pavelgalkin1985-dot.github.io/monkey-park-photo/img/arms-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Мама целует дочку в Monkey Park">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preload" href="../fonts/manrope-all.woff2" as="font" type="font/woff2" crossorigin=""><style>
-    :root {
-      --bg-paper: #ffffff;
-      --bg-subtle: #f6f5f4;
-      --bg-footer: #eeecef;
-      --bg-photo: #8d9290;
-      --ink: #080808;
-      --ink-soft: #2e2e2c;
-      --muted-desc: #62625e;
-      --muted-marker: #8b8b88;
-      --on-photo: #ffffff;
-      --pill-bg: #eae8e8;
-      --btn-bg: #080808;
-      --btn-hover: #262626;
-      --rule: #e2e1df;
-      --margin: clamp(20px, 3.2vw, 48px);
-      --max-w: 1440px;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      background: var(--bg-paper);
-      color: var(--ink);
-      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 400;
-      font-size: 16px;
-      line-height: 1.55;
-      letter-spacing: -0.015em;
-      color: var(--ink);
-      background: var(--bg-paper);
-      overflow-x: hidden;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-      border-radius: 0;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button {
-      font-family: inherit;
-      cursor: pointer;
-      border: none;
-      background: none;
-      color: inherit;
-    }
-
-    .container {
-      width: 100%;
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding-left: var(--margin);
-      padding-right: var(--margin);
-    }
-
-    /* Sticky Top Navigation */
-    .site-nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 60;
-      padding: 18px var(--margin);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      color: var(--on-photo);
-      transition: background-color 240ms ease, color 240ms ease, border-color 240ms ease, padding 240ms ease;
-      border-bottom: 1px solid transparent;
-    }
-
-    .site-nav.is-scrolled {
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      color: var(--ink);
-      border-bottom-color: var(--rule);
-      padding-top: 12px;
-      padding-bottom: 12px;
-    }
-
-    .nav-left {
-      display: flex;
-      align-items: center;
-      gap: clamp(20px, 4vw, 56px);
-    }
-
-    .logo {
-      font-size: 20px;
-      line-height: 1;
-      letter-spacing: -0.04em;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .nav-link {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      min-height: 40px;
-      font-size: 15px;
-      font-weight: 500;
-      letter-spacing: -0.01em;
-    }
-
-    .nav-link::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      bottom: 8px;
-      width: 100%;
-      height: 1.5px;
-      background: currentColor;
-      transform: scaleX(0);
-      transform-origin: left center;
-      transition: transform 200ms ease;
-    }
-
-    .nav-link:hover::after,
-    .nav-link:focus-visible::after {
-      transform: scaleX(1);
-    }
-
-    .nav-count {
-      font-size: 12px;
-      opacity: 0.65;
-      font-weight: 500;
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-    }
-
-    .pill-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 42px;
-      padding: 10px 22px;
-      border-radius: 999px;
-      background: var(--on-photo);
-      color: var(--ink);
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      transition: transform 160ms ease, background-color 160ms ease, color 160ms ease;
-      white-space: nowrap;
-    }
-
-    .site-nav.is-scrolled .pill-btn {
-      background: var(--btn-bg);
-      color: var(--on-photo);
-    }
-
-    .pill-btn:hover {
-      transform: scale(1.02);
-    }
-
-    .pill-btn:active {
-      transform: scale(0.98);
-    }
-
-    /* Full-bleed portrait sections */
-    .portrait-section {
-      position: relative;
-      width: 100%;
-      min-height: 760px;
-      height: 100svh;
-      max-height: 940px;
-      background-color: var(--bg-photo);
-      overflow: hidden;
-    }
-
-    .portrait-media {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-    }
-
-    .portrait-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 22%;
-      will-change: transform;
-    }
-
-    .portrait-scrim-top {
-      position: absolute;
-      inset: 0 0 auto 0;
-      height: 200px;
-      background: linear-gradient(to bottom, rgba(8, 8, 8, 0.48), rgba(8, 8, 8, 0));
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    .portrait-scrim-bottom {
-      position: absolute;
-      inset: auto 0 0 0;
-      height: 62%;
-      background: linear-gradient(to top, rgba(8, 8, 8, 0.72) 0%, rgba(8, 8, 8, 0.34) 52%, rgba(8, 8, 8, 0) 100%);
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    /* Hero Content */
-    .hero-content {
-      position: absolute;
-      left: var(--margin);
-      right: var(--margin);
-      bottom: clamp(44px, 7vh, 84px);
-      z-index: 3;
-      max-width: 980px;
-      color: var(--on-photo);
-    }
-
-    .hero-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.86);
-      margin-bottom: 18px;
-    }
-
-    .hero-headline {
-      font-size: clamp(44px, 6.8vw, 92px);
-      line-height: 0.98;
-      letter-spacing: -0.04em;
-      font-weight: 600;
-      color: var(--on-photo);
-    }
-
-    .line-mask {
-      display: block;
-      overflow: hidden;
-      padding-bottom: 6px;
-      margin-bottom: -6px;
-    }
-
-    .line-inner {
-      display: block;
-    }
-
-    .hero-sub {
-      margin-top: 22px;
-      max-width: 540px;
-      font-size: clamp(16px, 1.5vw, 20px);
-      line-height: 1.45;
-      font-weight: 400;
-      color: rgba(255, 255, 255, 0.92);
-    }
-
-    .hero-actions {
-      margin-top: 32px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .btn-primary-light {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 52px;
-      padding: 14px 28px;
-      border-radius: 999px;
-      background: var(--on-photo);
-      color: var(--ink);
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      transition: transform 160ms ease, background-color 160ms ease;
-    }
-
-    .btn-primary-light:hover {
-      transform: translateY(-1px);
-      background: #f2f1f0;
-    }
-
-    .btn-outline-light {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 52px;
-      padding: 14px 26px;
-      border-radius: 999px;
-      border: 1.5px solid rgba(255, 255, 255, 0.6);
-      background: rgba(8, 8, 8, 0.24);
-      backdrop-filter: blur(6px);
-      color: var(--on-photo);
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      transition: border-color 160ms ease, background-color 160ms ease;
-    }
-
-    .btn-outline-light:hover {
-      border-color: var(--on-photo);
-      background: rgba(8, 8, 8, 0.45);
-    }
-
-    /* Section Header Pattern */
-    .section-top {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 24px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .section-kicker {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--muted-desc);
-      margin-bottom: 12px;
-    }
-
-    .section-title {
-      font-size: clamp(32px, 4.2vw, 56px);
-      line-height: 1.04;
-      letter-spacing: -0.035em;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .section-lead {
-      max-width: 420px;
-      font-size: 16px;
-      line-height: 1.5;
-      color: var(--muted-desc);
-      text-align: right;
-    }
-
-    /* GALLERY SECTION (42 PHOTOS) */
-    .gallery-section {
-      background: var(--bg-paper);
-      padding: clamp(72px, 8vw, 128px) 0;
-    }
-
-    .gallery-grid {
-      margin-top: 36px;
-      display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .gallery-card {
-      position: relative;
-      overflow: hidden;
-      background: var(--bg-subtle);
-      cursor: pointer;
-      grid-column: span 4;
-      aspect-ratio: 4 / 5;
-    }
-
-    /* Editorial rhythm: wide feature frames mixed with vertical portraits */
-    .gallery-card.is-wide {
-      grid-column: span 6;
-      aspect-ratio: 4 / 3;
-    }
-
-    .gallery-card.is-tall {
-      grid-column: span 3;
-      aspect-ratio: 3 / 4;
-    }
-
-    .gallery-card.is-hidden {
-      display: none;
-    }
-
-    .gallery-card img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .gallery-card:hover img {
-      transform: scale(1.03);
-    }
-
-    .gallery-card-num {
-      position: absolute;
-      left: 12px;
-      bottom: 12px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(8, 8, 8, 0.52);
-      color: var(--on-photo);
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      opacity: 0;
-      transform: translateY(4px);
-      transition: opacity 200ms ease, transform 200ms ease;
-    }
-
-    .gallery-card:hover .gallery-card-num {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .gallery-footer {
-      margin-top: 40px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-
-    .gallery-counter-note {
-      font-size: 15px;
-      color: var(--muted-desc);
-      font-weight: 500;
-    }
-
-    .btn-dark {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 52px;
-      padding: 14px 28px;
-      border-radius: 999px;
-      background: var(--btn-bg);
-      color: var(--on-photo);
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      transition: transform 160ms ease, background-color 160ms ease;
-    }
-
-    .btn-dark:hover {
-      background: var(--btn-hover);
-      transform: translateY(-1px);
-    }
-
-    .btn-dark:active {
-      transform: scale(0.98);
-    }
-
-    .btn-outline-dark {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 52px;
-      padding: 14px 28px;
-      border-radius: 999px;
-      border: 1.5px solid var(--ink);
-      color: var(--ink);
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      transition: background-color 160ms ease, color 160ms ease;
-    }
-
-    .btn-outline-dark:hover {
-      background: var(--ink);
-      color: var(--on-photo);
-    }
-
-    /* SERVICES / PRICING SECTION */
-    .services-section {
-      background: var(--bg-subtle);
-      border-top: 1px solid var(--rule);
-      padding: clamp(72px, 8vw, 128px) 0;
-    }
-
-    .services-grid {
-      margin-top: 44px;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 28px;
-      align-items: stretch;
-    }
-
-    .service-card {
-      background: var(--bg-paper);
-      border: 1px solid var(--rule);
-      display: flex;
-      flex-direction: column;
-      transition: transform 240ms ease, border-color 240ms ease;
-    }
-
-    .service-card:hover {
-      border-color: var(--ink);
-    }
-
-    .service-photo-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      background: var(--bg-photo);
-      overflow: hidden;
-    }
-
-    .service-photo {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 360ms ease;
-    }
-
-    .service-card:hover .service-photo {
-      transform: scale(1.03);
-    }
-
-    .service-badge {
-      position: absolute;
-      top: 16px;
-      left: 16px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: var(--ink);
-      color: var(--on-photo);
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-    }
-
-    .service-body {
-      padding: 28px 28px 32px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .service-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .service-title {
-      font-size: 26px;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .service-price {
-      font-size: 30px;
-      line-height: 1.1;
-      letter-spacing: -0.03em;
-      font-weight: 700;
-      color: var(--ink);
-      white-space: nowrap;
-    }
-
-    .service-desc {
-      margin-top: 14px;
-      font-size: 15px;
-      line-height: 1.55;
-      color: var(--muted-desc);
-    }
-
-    .service-list {
-      margin-top: 22px;
-      padding-top: 20px;
-      border-top: 1px solid var(--rule);
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      font-size: 15px;
-      line-height: 1.45;
-      color: var(--ink);
-      flex: 1;
-    }
-
-    .service-list li {
-      position: relative;
-      padding-left: 18px;
-    }
-
-    .service-list li::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 9px;
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--ink);
-    }
-
-    .service-cta {
-      margin-top: 28px;
-      width: 100%;
-    }
-
-    /* COMPARISON */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(8, 8, 8, 0.56);
-      backdrop-filter: blur(4px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 200ms ease;
-    }
-
-    .modal-backdrop.is-open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-
-    .modal-panel {
-      width: 100%;
-      max-width: 500px;
-      background: var(--bg-paper);
-      padding: 36px 32px 32px;
-      position: relative;
-      color: var(--ink);
-      max-height: 92vh;
-      overflow-y: auto;
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 18px;
-      right: 18px;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: var(--pill-bg);
-      color: var(--ink);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .modal-title {
-      font-size: 26px;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      font-weight: 600;
-      padding-right: 36px;
-    }
-
-    .modal-subtitle {
-      margin-top: 8px;
-      color: var(--muted-desc);
-      font-size: 15px;
-      line-height: 1.45;
-    }
-
-    .modal-direct {
-      margin-top: 20px;
-      padding: 16px 18px;
-      background: var(--bg-subtle);
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 14px;
-    }
-
-    .modal-direct strong {
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    .modal-form {
-      margin-top: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .form-field {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .form-label {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--ink-soft);
-    }
-
-    .form-input,
-    .form-select {
-      width: 100%;
-      padding: 12px 14px;
-      border: 1px solid #d4d3d0;
-      background: var(--bg-paper);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 15px;
-      outline: none;
-      transition: border-color 160ms ease;
-    }
-
-    .form-input:focus,
-    .form-select:focus {
-      border-color: var(--ink);
-    }
-
-    .modal-success {
-      display: none;
-      padding: 16px 0 4px;
-    }
-
-    .modal-success.is-visible {
-      display: block;
-    }
-
-    /* GALLERY LIGHTBOX */
-    .lightbox-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 120;
-      background: rgba(8, 8, 8, 0.94);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 64px 24px 36px;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 200ms ease;
-    }
-
-    .lightbox-backdrop.is-open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-
-    .lightbox-top {
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      padding: 18px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      color: var(--on-photo);
-    }
-
-    .lightbox-counter {
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-    }
-
-    .lightbox-close {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.14);
-      color: var(--on-photo);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: background-color 160ms ease;
-    }
-
-    .lightbox-close:hover {
-      background: rgba(255, 255, 255, 0.28);
-    }
-
-    .lightbox-stage {
-      position: relative;
-      width: 100%;
-      max-width: 1160px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .lightbox-img {
-      max-width: 100%;
-      max-height: 76vh;
-      object-fit: contain;
-      user-select: none;
-    }
-
-    .lightbox-nav {
-      position: fixed;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.14);
-      color: var(--on-photo);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: background-color 160ms ease;
-    }
-
-    .lightbox-nav:hover {
-      background: rgba(255, 255, 255, 0.28);
-    }
-
-    .lightbox-prev { left: 20px; }
-    .lightbox-next { right: 20px; }
-
-    .lightbox-caption {
-      margin-top: 16px;
-      color: rgba(255, 255, 255, 0.78);
-      font-size: 14px;
-      text-align: center;
-      max-width: 640px;
-    }
-
-    /* Motion */
-    html.js-motion .hero-portrait-img {
-      transform: scale(1.04);
-      transition: transform 1100ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    html.js-motion.is-loaded .hero-portrait-img {
-      transform: scale(1);
-    }
-
-    html.js-motion .hero-line-1,
-    html.js-motion .hero-line-2 {
-      transform: translateY(105%);
-      transition: transform 680ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    html.js-motion.is-loaded .hero-line-1 {
-      transform: translateY(0);
-      transition-delay: 140ms;
-    }
-
-    html.js-motion.is-loaded .hero-line-2 {
-      transform: translateY(0);
-      transition-delay: 240ms;
-    }
-
-    /* Responsive: Tablet */
-    @media (max-width: 1040px) {
-
-      .services-grid {
-        grid-template-columns: 1fr;
-        max-width: 640px;
-      }
-      .gallery-card,
-      .gallery-card.is-wide,
-      .gallery-card.is-tall {
-        grid-column: span 6;
-        aspect-ratio: 4 / 5;
-      }
-
-      .section-top {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .section-lead {
-        text-align: left;
-      }
-    }
-
-    /* Responsive: Mobile */
-    @media (max-width: 750px) {
-      body {
-        padding-bottom: 68px;
-      }
-
-      .site-nav {
-        padding: 14px var(--margin);
-      }
-
-      .nav-links {
-        display: none;
-      }
-
-      .logo {
-        font-size: 17px;
-      }
-
-      .pill-btn {
-        min-height: 38px;
-        padding: 8px 16px;
-        font-size: 13px;
-      }
-
-      .portrait-section {
-        min-height: 620px;
-        height: 92svh;
-      }
-
-      .hero-eyebrow {
-        font-size: 11px;
-        margin-bottom: 12px;
-      }
-
-      .hero-actions {
-        margin-top: 24px;
-      }
-
-      .btn-primary-light,
-      .btn-outline-light {
-        width: 100%;
-      }
-
-      .gallery-grid {
-        gap: 10px;
-      }
-
-      .gallery-card,
-      .gallery-card.is-wide,
-      .gallery-card.is-tall {
-        grid-column: span 6;
-        aspect-ratio: 3 / 4;
-      }
-
-      .gallery-card:nth-child(3n + 1) {
-        grid-column: span 12;
-        aspect-ratio: 4 / 3;
-      }
-
-      .lightbox-nav {
-        width: 40px;
-        height: 40px;
-      }
-      .lightbox-prev { left: 10px; }
-      .lightbox-next { right: 10px; }
-
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      html.js-motion * {
-        transition-duration: 120ms !important;
-        transition-delay: 0ms !important;
-        transform: none !important;
-      }
-    }
-
-html { scroll-padding-top: 66px; }
-body.locked { overflow:hidden; }
-[hidden] { display:none!important; }
-a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px solid currentColor;outline-offset: 3px;}
-.hero-portrait-img {object-position:44% 19%;}
-.hero-section .portrait-scrim-top {background:linear-gradient(to bottom,rgba(8,8,8,.63),transparent);}
-.hero-section .portrait-scrim-bottom {height:76%;background:linear-gradient(to top,rgba(8,8,8,.82),rgba(8,8,8,.29) 63%,transparent),linear-gradient(45deg,rgba(8,8,8,.45),transparent 52%);}
-.hero-eyebrow,.hero-sub,.story-paragraphs {color:#fff;}
-.service-badge {z-index:1;pointer-events:none;}
-.service-photo-frame {cursor:zoom-in;}
-.service-photo[data-img="2"]{object-position:50% 42%;}
-.service-photo[data-img="7"]{object-position:50% 31%;}
-.service-photo[data-img="4"]{object-position:50% 50%;}
-.story-portrait .portrait-img {object-position:22% 11%;}
-.memories-section .portrait-img {object-position:19% 29%;}
-.story-portrait .portrait-scrim-bottom {height:72%;background:linear-gradient(to top,rgba(8,8,8,.88),rgba(8,8,8,.56) 50%,transparent);}
-.hero-sub,.section-lead,.service-desc,.story-paragraphs p {text-wrap:pretty;}
-.service-list strong {font-weight:700;}
-.text-action {text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px; font-size:inherit;font-weight:600;line-height:1.5}
-.gallery-card img {object-position:var(--subject,50% 45%);}
-.gallery-card:focus-visible,.service-photo-frame:focus-visible{outline-color:var(--ink);}
-.modal-panel {max-height:calc(100dvh - 32px);overscroll-behavior:contain;}
-.modal-direct a {width:fit-content;}
-.modal-direct a:hover {text-decoration:underline;text-underline-offset:4px;}
-.modal-backdrop:not(.is-open),.lightbox-backdrop:not(.is-open){visibility:hidden;}
-.modal-subtitle,.form-label,.form-input,.form-select{letter-spacing:-.01em;}
-.modal-form .form-field{min-width:0;}
-.modal-form .form-input,.form-select {min-width:0;max-width:100%;font-size:16px;min-height:46px;}
-.note {font-size:14px; line-height:1.45;color:var(--muted-desc);}
-.format-choice {text-align:left;width:100%;display:block;border-bottom:1px solid var(--rule);padding:17px 0;}
-.format-choice:hover .format-title {text-decoration:underline;text-underline-offset:4px;}
-.format-line {display:flex;align-items:baseline;justify-content:space-between;gap:10px;letter-spacing:-.02em;font-size:18px;margin-bottom:6px;font-weight:600;}
-.format-line b {white-space:nowrap;}
-#details {min-height:2.9em;}
-.modal-backdrop .btn-dark {width:100%;min-height:48px;}
-#copyText {font-size:14px;min-height:34px;}
-#copyStatus {overflow-wrap:anywhere;}
-#compareOptions {margin-top:12px;}
-.lightbox-backdrop {touch-action:pinch-zoom;overscroll-behavior:contain;}
-.lightbox-top,.lightbox-nav {z-index:2;}
-.lightbox-nav {background:rgba(8,8,8,.58);border:1px solid rgba(255,255,255,.45);}
-.lightbox-nav:hover {background:rgba(8,8,8,.8);}
-.lightbox-img {max-height:calc(100dvh - 162px);max-width:100%;-webkit-user-drag:none;}
-
-@media(min-width:1041px) and (max-width:1250px) {
-  .service-head {align-items:flex-start;flex-direction:column;}
-}
-@media(min-width:751px) and (max-width:850px){
-  .nav-links {gap:16px;}
-  .nav-left {gap:20px;}
-}
-@media(max-width:1040px){
-  .gallery-grid .gallery-card.is-wide {grid-column:span 12;aspect-ratio:4/3;}
-  .gallery-grid .gallery-card.is-tall {grid-column:span 6;aspect-ratio:3/4;}
-  .services-grid {margin-inline:auto;}
-}
-@media(max-width:750px) {
-  .hero-section .portrait-img {object-position:44% 12%;}
-  .hero-section .portrait-scrim-bottom {height:64%;background:linear-gradient(to top,rgba(8,8,8,.86),rgba(8,8,8,.45) 60%,transparent);}
-  .hero-content {bottom:32px;}
-  .hero-section {min-height:630px;height:calc(100svh - 64px - env(safe-area-inset-bottom));}
-  .hero-sub {margin-top:16px;}
-  .hero-actions {gap:10px;}
-  .gallery-footer {gap:14px;}
-  .gallery-footer button,.closing-actions,.closing-actions>* {width:100%;}
-
-  body {padding-bottom:calc(68px + env(safe-area-inset-bottom));}
-  .modal-backdrop {padding:12px;}
-  .modal-panel {padding:26px 20px;}
-  .modal-title {font-size:24px;}
-  .modal-close {top:14px;right:14px;}
-  .modal-direct {margin-top:14px;}
-  .modal-form {margin-top:16px;gap:12px;}
-
-  .lightbox-backdrop {padding-inline:10px;}
-  .story-portrait .portrait-img {object-position:20% 30%;}
-  .story-portrait .portrait-scrim-bottom {height:72%;}
-  .service-body {padding:22px 20px 26px;}
-  .service-title {font-size:23px;}
-  .service-price {font-size:26px;}
-  .hero-section .portrait-scrim-top {height:115px;}
-}
-@media(max-width:365px) {
-  .hero-headline {font-size:39px;}
-  .site-nav {gap:8px;}
-  .service-head {flex-direction:column;gap:6px;}
-
-  .format-line{font-size:16px;}
-  .modal-panel {padding-inline:16px;}
-}
-@media(max-height:700px) and (min-width:751px) {
- .hero-section {min-height:660px;}
- .hero-content {bottom:32px;}
- .hero-headline {font-size:clamp(52px,6.2vw,80px);}
-}
-@media(max-height:560px) and (orientation:landscape){.lightbox-img{max-height:84dvh;max-width:calc(100vw - 142px);}.lightbox-backdrop{padding:0;}.lightbox-caption{display:none;}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;}}
-
-.hero-section .hero-portrait-img{object-position:46% 4%}
-.hero-section{background:#101010}
-.hero-section .portrait-scrim-bottom{height:49%;background:linear-gradient(0deg,rgba(6,6,6,.95),rgba(6,6,6,.63) 48%,transparent)}
-@media(min-width:751px){
- .hero-section{min-height:max(660px,calc(26vw + 300px),39vw);max-height:max(940px,40vw)}
- .hero-content{max-width:none;bottom:clamp(26px,4.7vh,52px)}
- .hero-headline{font-size:clamp(44px,6vw,102px);line-height:1.06}
- .hero-eyebrow{margin-bottom:10px}
- .hero-headline .line-mask,.hero-headline .line-inner{display:inline}
- .hero-headline .line-mask+.line-mask{margin-left:.02em}
- .hero-sub{max-width:555px;font-size:clamp(16px,1.4vw,20px);margin-top:16px}
- .hero-actions{margin-top:18px}
-}
-@media(min-width:1041px){
- .hero-content{display:grid;grid-template-columns:1fr auto;column-gap:20px;align-items:end}
- .hero-headline,.hero-eyebrow{grid-column:1/-1}
- .hero-actions{margin-top:0}
-}
-@media(max-width:1040px) and (min-width:751px){
- .hero-section{min-height:715px;max-height:110vw}
- .hero-section .portrait-scrim-bottom{height:48%}
-}
-@media(max-width:750px){
- .hero-section{height:auto;min-height:min(calc(100svh - 64px - env(safe-area-inset-bottom)),calc(110vw + 365px));display:flex;flex-direction:column;justify-content:flex-end;max-height:none}
- .hero-section .portrait-media{height: min(114vw, 100%);top:0;bottom:auto}
- .hero-section .portrait-media:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101010 0%,rgba(16,16,16,.58) 15%,transparent 38%)}
- .hero-section .portrait-scrim-bottom{display:none}
- .hero-content{position:relative;inset:auto;margin: min(82vw,530px) var(--margin) 30px}
- .hero-section .hero-portrait-img{object-position:46% 4%}
- .hero-headline{font-size:clamp(37px,11.55vw,60px)}
- .hero-sub{max-width:465px}
-}
-@media(min-width:520px) and (max-width:750px){
- .hero-section .portrait-media{height:min(104vw,690px)}
- .hero-actions a{width:auto}
- .hero-section{min-height:min(100svh,895px)}
-}
-
-@font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:swap;src:url(../fonts/manrope-all.woff2) format("woff2")}
-body{padding-bottom:0;font-synthesis:none}
-body,button,a{font-family:Manrope,Arial,sans-serif}
-.site-nav .nav-links{display:flex;align-items:center;gap:clamp(16px,2.6vw,40px)}
-.nav-link,.site-nav .pill-btn{font-weight:650;font-size:15px;letter-spacing:-.015em}
-.site-nav .pill-btn{padding-inline:24px}
-.hero-section .hero-portrait-img{object-position:46% 9%}
-.hero-section .portrait-scrim-top{background:linear-gradient(180deg,rgba(0,0,0,.6),transparent)}
-.hero-eyebrow,.section-kicker{font-size:12px;font-weight:700;letter-spacing:.095em}
-.section-kicker{color:#62605e}
-.section-title,.hero-headline{font-weight:620;letter-spacing:-.045em}
-.section-lead,.service-desc,.service-list,.note{font-size:16px;line-height:1.52;letter-spacing:-.012em;color:#464442}
-.service-list{color:#151412;gap:8px;font-size:15px;flex:0 0 auto}
-.service-desc{flex:1 0 auto}
-.service-body{padding:clamp(20px,1.85vw,30px)}
-.services-grid{gap:clamp(16px,1.55vw,26px)}
-.services-grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
-.service-card{border:0}
-.service-photo-frame{aspect-ratio:5/4}
-.service-photo[data-img="39"]{object-position:50% 29%}
-.service-photo[data-img="2"]{object-position:50% 40%}
-.service-head{gap:8px;align-items:baseline}
-.service-title,.service-price{font-size:clamp(21px,1.82vw,30px);letter-spacing:-.035em;line-height:1.16;font-weight:650}
-.service-price{font-weight:750;font-variant-numeric:tabular-nums}
-.services-grid.four .service-head{flex-direction:column}
-.services-grid.four .service-title{font-size:21px}
-.services-grid.four .service-price{font-size:28px}
-.format-choice{padding:16px 0}
-.format-choice:last-child{border-bottom:none;padding-bottom:0}
-.format-choice:hover .format-title{text-decoration:none}
-.format-line{font-size:19px;line-height:1.25}
-.note{font-size:15px}
-#compareOptionsModal .modal-panel{max-width:555px}
-.portfolio-end{display:flex;align-items:center;justify-content:space-between;padding:26px var(--margin) calc(26px + env(safe-area-inset-bottom));font-size:14px;font-weight:650}
-.portfolio-end a{padding:9px 0}
-.portfolio-end a:hover{text-decoration:underline;text-underline-offset:4px}
-.hero-actions a,.gallery-footer button,.text-action{font-weight:650}
-@media(min-width:751px){
-  .hero-section{min-height:max(650px,calc(26vw + 312px),42vw)}
-  .hero-headline{line-height:1.1}
-  .hero-content{bottom:clamp(26px,4.5vh,46px)}
-  .hero-section .portrait-scrim-bottom{height:53%}
-}
-@media(max-width:1199px){
-  .services-grid.four{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
-  .services-grid.four .service-head{flex-direction:row}
-  .services-grid.four .service-price,.services-grid.four .service-title{font-size:23px}
-}
-@media(min-width:751px) and (max-width:1040px){
-  .services-grid:not(.four){max-width:none;grid-template-columns:repeat(3,minmax(0,1fr))}
-  .services-grid:not(.four) .service-head{flex-direction:column}
-  .service-body{padding:18px}
-  .service-desc,.service-list{font-size:15px}
-}
-@media(max-width:750px){
-  .site-nav,.site-nav.is-scrolled{gap:8px;padding:10px var(--margin)}
-  .site-nav .nav-links{gap:14px}
-  .nav-count{display:none}
-  .site-nav .nav-link,.site-nav .pill-btn{font-size:14px;min-height:38px}
-  .site-nav .pill-btn{padding:8px 17px}
-  .hero-section .hero-portrait-img{object-position:46% 10%}
-  .hero-section{min-height:min(100svh,calc(109vw + 350px));padding-bottom:env(safe-area-inset-bottom)}
-  .hero-content{margin-top:min(83vw,530px)}
-  .hero-eyebrow,.section-kicker{font-size:11px;letter-spacing:.07em}
-  .gallery-section,.services-section{padding:52px 0}
-  .section-top{gap:16px;padding-bottom:22px}
-  .gallery-grid,.services-grid{margin-top:24px}
-  .services-grid,.services-grid.four{grid-template-columns:1fr;gap:22px}
-  .service-photo-frame{aspect-ratio:1.55}
-  .service-body{padding:22px}
-  .service-head,.services-grid.four .service-head{flex-direction:row;gap:8px}
-  .service-head .service-price,.service-head .service-title,.services-grid.four .service-head>*{font-size:clamp(20px,5.65vw,25px)}
-  .service-desc{margin-top:12px}
-  .service-list{margin-top:16px;padding-top:15px}
-  .portfolio-end{font-size:13px}
-}
-@media(max-width:370px){
- .site-nav .nav-links{gap:9px}
- .site-nav .pill-btn{padding-inline:12px}
- .site-nav .logo{font-size:15px}
- .service-head,.services-grid.four .service-head{flex-direction:column}
- .format-line{font-size:16px}
- .note{font-size:14px}
- .hero-section .hero-eyebrow{font-size:10px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="preload" href="../fonts/shantellsans.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="../fonts/nunito.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="../party.css">
 </head>
 <body>
 
-  <nav class="site-nav" id="siteNav" aria-label="Основная навигация"><a href="#top" class="logo">MONKEY PARK</a><div class="nav-links"><a href="#gallery" class="nav-link">Галерея <span class="nav-count">42</span></a><a href="#services" class="pill-btn">Цены</a></div></nav>
+  <nav class="site-nav" id="siteNav" aria-label="Основная навигация"><a href="#top" class="logo"><svg class="camera" aria-hidden="true" focusable="false" viewBox="0 0 56 50" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(-9 28 25)">
+    <path d="M17 11l3-6q1-2 4-2h10q3 0 4 3l2 5 9 1q5 0 5 6l-1 21q0 6-6 6L9 46q-6 0-6-6L2 18q0-6 6-6Z" fill="#ffda52"></path>
+    <circle cx="28" cy="27.5" r="14" fill="#2d2042"></circle>
+    <path d="M28 36.8C11 26 24 16 28 23.8 35 15.8 43 27 28 36.8Z" fill="#ff93ac"></path>
+    <path d="M44 17.8h4" stroke="#2d2042" stroke-width="3.5"></path>
+  </g></svg>Monkey Park</a><div class="nav-links"><a href="#gallery" class="nav-link">Галерея <span class="nav-count">42</span></a><a href="#services" class="pill-btn">Цены</a></div></nav>
 
   <header class="portrait-section hero-section" id="top">
     <div class="portrait-media">
@@ -1236,18 +38,25 @@ body,button,a{font-family:Manrope,Arial,sans-serif}
     <div class="portrait-scrim-bottom"></div>
 
     <div class="hero-content">
-      <div class="hero-eyebrow">Фотосъёмка в Monkey Park · Москва</div>
-      <h1 class="hero-headline">
-        <span class="line-mask"><span class="line-inner hero-line-1">Сегодня вы</span></span>
-        <span class="line-mask"><span class="line-inner hero-line-2">тоже в кадре</span></span>
-      </h1>
+      <div class="hero-eyebrow"><svg class="sparkles" aria-hidden="true" focusable="false" viewBox="0 0 34 32" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4Q13 16 1 19q12 0 14 12 0-13 10-15Q14 15 11 4Z" fill="#ffc421"></path><path d="M26 0q-1 8-7 8 7 1 7 7 1-7 8-7-7-1-8-8Z" fill="#ff8caf"></path></svg>Съёмка детских праздников · Москва</div>
+      <h1 class="hero-headline">Сегодня вы <span>тоже <em>в кадре<svg class="swoop" aria-hidden="true" focusable="false" viewBox="0 0 285 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M5 15C83 4 211 2 279 15Q202 9 134 20" stroke="currentColor" stroke-width="6.4"></path></svg></em></span><svg class="rays" aria-hidden="true" focusable="false" viewBox="0 0 53 54" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 25 12 6M20 32 39 14M29 44l18-3" stroke="currentColor" stroke-width="7"></path></svg></h1>
       <p class="hero-sub">Играйте с детьми, обнимайтесь, задувайте свечи. Мы снимем вас всех вместе.</p>
       <div class="hero-actions">
-        <a href="#gallery" class="btn-primary-light">Смотреть 42 кадра</a>
-        <a href="#services" class="btn-outline-light">30 минут · 3&nbsp;500&nbsp;₽</a>
+        <a href="#gallery" class="btn-primary-light"><svg class="photos" aria-hidden="true" focusable="false" viewBox="0 0 26 26" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor" stroke-width="2"><rect x="5.5" y="3" width="18" height="16" rx="3"></rect><path d="m6 16 6-6 5 5 3-3 3 3M2 8v12q0 3 3 3h13"></path></g><circle cx="18" cy="8" r="1.6" fill="currentColor"></circle></svg>Смотреть 42 кадра</a>
+        <a href="#services" class="btn-outline-light">30 минут · 4&nbsp;000&nbsp;₽<svg class="down" aria-hidden="true" focusable="false" viewBox="0 0 22 22" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3v15m-7-7 7 7 7-7" stroke="currentColor" stroke-width="2.5"></path></svg></a>
       </div>
     </div>
-  </header>
+  <svg class="hero-star" aria-hidden="true" focusable="false" viewBox="0 0 170 170" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M77 102Q53 105 37 117Q47 95 45 85L16 69Q36 65 52 66Q54 53 65 28Q70 48 79 64Q89 62 113 65L86 84Q93 100 92 119Z" stroke="#ffda52" stroke-width="6" transform="rotate(-16 65 74)"></path>
+  <path d="M99 17l4 14m15 5 12-13m-4 29 15-3" stroke="#ff9fbb" stroke-width="6"></path>
+  <path d="M128 98q1 17-13 22 16-2 22 13-2-16 12-20-17 1-21-15Z" stroke="#bdb0ff" stroke-width="4"></path>
+  <circle cx="69" cy="144" r="4.8" fill="#fffae7"></circle></svg><svg class="hero-heart" aria-hidden="true" focusable="false" viewBox="0 0 170 154" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M79 130C55 103 29 71 43 52 53 37 74 50 80 77 85 49 123 22 135 52 146 80 101 105 79 130Z" stroke="#ff94b2" stroke-width="7"></path>
+  <path d="M83 30 87 14M105 26l10-14M63 31 55 18" stroke="#ffda52" stroke-width="5.5"></path>
+  <path d="M17 94q5 9 14 8-9 3-8 14-4-10-14-9 10-3 8-13Z" fill="#fff8ed"></path>
+  <circle cx="143" cy="105" r="5" fill="#8deacf"></circle></svg><svg class="hero-ribbon" aria-hidden="true" focusable="false" viewBox="0 0 174 100" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M7 72c24 14 63 12 76-15C98 24 54 25 58 56c4 31 61 22 82-43" stroke="#bfb1ff" stroke-width="6"></path>
+ <path d="m130 78 10 11m10-25 13 3" stroke="#ffda52" stroke-width="6"></path></svg><svg class="wave" aria-hidden="true" focusable="false" preserveAspectRatio="none" viewBox="0 0 1440 42" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 19Q95 -4 228 19T504 17Q620 -3 761 18T1043 17Q1156 -5 1285 17Q1370 31 1440 16V43H0Z" fill="currentColor"></path></svg></header>
 
   <main>
 
@@ -1256,9 +65,15 @@ body,button,a{font-family:Manrope,Arial,sans-serif}
         <div class="section-top">
           <div>
             <div class="section-kicker">Портфолио · 42 фотографии</div>
-            <h2 class="section-title">Праздник в кадрах</h2>
+            <h2 class="section-title">Праздник в кадрах<svg class="hat" aria-hidden="true" focusable="false" viewBox="0 0 90 96" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs><clipPath id="hat-clip"><path d="M13 72 66 20 68 90Z"></path></clipPath></defs>
+  <path d="M13 72Q38 44 66 20Q72 66 68 90Z" fill="#ff849f"></path>
+  <g stroke="#ffdf54" stroke-width="10" clip-path="url(#hat-clip)"><path d="M22 45l57 19M46 28l32 11M0 62l78 26"></path></g>
+  <path d="M10 72Q31 82 68 90" stroke="#754bd7" stroke-width="8"></path>
+  <circle cx="66" cy="18" r="10" fill="#7952e1"></circle>
+  <path d="m14 36-9-2m22-14-5-12m53 39 10-5" stroke="#ffad27" stroke-width="5"></path></svg></h2>
           </div>
-          <p class="section-lead">От тихого «Загадай желание» до прыжка всей компанией. Откройте любой кадр, чтобы полистать фотографии.</p>
+          <p class="section-lead">От тихого «Загадай желание» до прыжка всей компанией. Нажмите на фото, чтобы полистать галерею.</p>
         </div>
 
         <div class="gallery-grid" id="galleryGrid"><button type="button" class="gallery-card is-wide" data-photo="0" aria-label="Открыть фото 1 из 42. Ребята выдувают густое облако на научном шоу" style="--subject:48% 15%"><img data-img="1" src="../img/cloud-480.webp" width="480" height="320" alt="Ребята выдувают густое облако на научном шоу" srcset="../img/cloud-480.webp 480w, ../img/cloud-900.webp 900w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">01</span></button>
@@ -1312,54 +127,60 @@ body,button,a{font-family:Manrope,Arial,sans-serif}
       </div>
     </section>
 
-    <section class="services-section" id="services">
+    <section class="services-section" id="services"><svg class="wave" aria-hidden="true" focusable="false" preserveAspectRatio="none" viewBox="0 0 1440 42" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 19Q95 -4 228 19T504 17Q620 -3 761 18T1043 17Q1156 -5 1285 17Q1370 31 1440 16V43H0Z" fill="currentColor"></path></svg>
       <div class="container">
         <div class="section-top">
           <div>
             <div class="section-kicker">Фотосъёмка в Monkey Park</div>
-            <h2 class="section-title">Форматы и цены</h2>
+            <h2 class="section-title">Форматы и цены<svg class="balloons" aria-hidden="true" focusable="false" viewBox="0 0 96 104" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M28 52c6 10 25 12 20 31-3 9 3 11 4 16m11-54c-1 23-22 26-15 42" stroke="#45335e" stroke-width="2.8"></path>
+  <path d="M33 53C9 56-9 28 12 16 37 2 55 35 33 53L39 58 31 61Z" fill="#ff8da8"></path>
+  <path d="M14 24q-5 6-1 13" stroke="#ffdfdf" stroke-width="4"></path>
+  <path d="M62 51C38 46 35 9 58 5 83 0 96 34 62 51L64 58 55 55Z" fill="#ffcb36"></path>
+  <path d="M55 16q-5 4-4 11" stroke="#fff7d9" stroke-width="4"></path>
+  <path d="m80 65 10-5M72 75l9 7M23 74l-9 6" stroke="#8761d9" stroke-width="5"></path></svg></h2>
           </div>
           <p class="section-lead"><button type="button" class="text-action" data-compare="">Сравнить четыре варианта</button></p>
         </div>
 
-        <div class="services-grid four"><article class="service-card">
+        <div class="services-grid four"><article class="service-card" data-package="39">
             <div class="service-photo-frame" data-photo="20" tabindex="0" role="button" aria-label="Открыть фото. Улыбающаяся девочка с двумя косичками на разноцветной горке"><img data-img="39" src="../img/braids-480.webp" width="480" height="720" alt="Улыбающаяся девочка с двумя косичками на разноцветной горке" srcset="../img/braids-480.webp 480w, ../img/braids-760.webp 760w" sizes="(max-width:750px) 94vw, (max-width:1199px) 46vw, 22vw" loading="lazy" decoding="async" class="service-photo"></div>
             <div class="service-body">
               <div class="service-head">
-                <h3 class="service-title">30 минут</h3>
-                <div class="service-price">3&nbsp;500&nbsp;₽</div>
+                <h3 class="service-title">30&nbsp;минут</h3>
+                <div class="service-price">4&nbsp;000&nbsp;₽</div>
               </div>
               <p class="service-desc">Соберём всю семью у фотозоны или снимем, как именинник задувает свечи и принимает поздравления.</p>
               <ul class="service-list"><li>30 минут съёмки</li></ul>
 
             </div>
-          </article><article class="service-card">
+          </article><article class="service-card" data-package="2">
             <div class="service-photo-frame" data-photo="33" tabindex="0" role="button" aria-label="Открыть фото. Девочка с косичками задувает свечи на шоколадном торте"><img data-img="2" src="../img/candles-480.webp" width="480" height="621" alt="Девочка с косичками задувает свечи на шоколадном торте" loading="lazy" decoding="async" class="service-photo" srcset="../img/candles-480.webp 480w, ../img/candles-900.webp 900w" sizes="(max-width:750px) 94vw, (max-width:1199px) 46vw, 22vw"></div>
             <div class="service-body">
               <div class="service-head">
-                <h3 class="service-title">1 час</h3>
+                <h3 class="service-title">1&nbsp;час</h3>
                 <div class="service-price">7&nbsp;000&nbsp;₽</div>
               </div>
               <p class="service-desc">Снимем целую программу от первого знакомства с ведущим до общего фото с друзьями.</p>
               <ul class="service-list"><li><strong>60–80 фотографий</strong></li><li>Один час подряд, без перерывов</li></ul>
 
             </div>
-          </article><article class="service-card">
+          </article><article class="service-card" data-package="7">
             <div class="service-photo-frame" data-photo="2" tabindex="0" role="button" aria-label="Открыть фото. Мальчик смеётся в бассейне с разноцветными шариками"><img data-img="7" src="../img/play-480.webp" width="480" height="672" alt="Мальчик смеётся в бассейне с разноцветными шариками" loading="lazy" decoding="async" class="service-photo" srcset="../img/play-480.webp 480w, ../img/play-900.webp 900w" sizes="(max-width:750px) 94vw, (max-width:1199px) 46vw, 22vw"></div>
             <div class="service-body">
               <div class="service-head">
-                <h3 class="service-title">1,5 часа</h3>
+                <h3 class="service-title">1,5&nbsp;часа</h3>
                 <div class="service-price">9&nbsp;000&nbsp;₽</div>
               </div>
               <p class="service-desc">Шоу в начале, а торт через два часа? Снимем оба события и успеем сделать портреты в перерыве.</p>
               <ul class="service-list"><li><strong>90–110 электронных фотографий</strong></li><li>Фотограф с вами 3 часа</li><li>Три съёмки по 30 минут</li></ul>
 
             </div>
-          </article><article class="service-card">
+          </article><article class="service-card" data-package="4">
             <div class="service-photo-frame" data-photo="19" tabindex="0" role="button" aria-label="Открыть фото. Мама целует именинницу под розовым шаром в форме девятки"><img data-img="4" src="../img/nine-480.webp" width="480" height="671" alt="Мама целует именинницу под розовым шаром в форме девятки" loading="lazy" decoding="async" class="service-photo" srcset="../img/nine-480.webp 480w, ../img/nine-900.webp 900w" sizes="(max-width:750px) 94vw, (max-width:1199px) 46vw, 22vw"></div>
             <div class="service-body">
               <div class="service-head">
-                <h3 class="service-title">Весь праздник</h3>
+                <h3 class="service-title">Весь&nbsp;праздник</h3>
                 <div class="service-price">12&nbsp;000&nbsp;₽</div>
               </div>
               <p class="service-desc">Снимем каждую программу, игры между ними и семейные объятия. Соберём всех гостей для общего портрета.</p>
@@ -1370,7 +191,13 @@ body,button,a{font-family:Manrope,Arial,sans-serif}
       </div>
     </section>
 
-  </main><footer class="portfolio-end"><span>Monkey Park · Москва</span><a href="#top">Наверх ↑</a></footer>
+  </main><footer class="portfolio-end"><span><svg class="camera" aria-hidden="true" focusable="false" viewBox="0 0 56 50" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(-9 28 25)">
+    <path d="M17 11l3-6q1-2 4-2h10q3 0 4 3l2 5 9 1q5 0 5 6l-1 21q0 6-6 6L9 46q-6 0-6-6L2 18q0-6 6-6Z" fill="#ffda52"></path>
+    <circle cx="28" cy="27.5" r="14" fill="#2d2042"></circle>
+    <path d="M28 36.8C11 26 24 16 28 23.8 35 15.8 43 27 28 36.8Z" fill="#ff93ac"></path>
+    <path d="M44 17.8h4" stroke="#2d2042" stroke-width="3.5"></path>
+  </g></svg>Monkey Park · Москва</span><a href="#top">Наверх ↑</a></footer>
 
   <div class="modal-backdrop" id="compareOptionsModal" role="dialog" aria-modal="true" aria-labelledby="comparisonTitle" aria-hidden="true" inert="">
 <div class="modal-panel"><button type="button" class="modal-close" aria-label="Закрыть сравнение">
@@ -1380,7 +207,7 @@ body,button,a{font-family:Manrope,Arial,sans-serif}
         </svg>
       </button>
 <h2 class="modal-title" id="comparisonTitle">Форматы съёмки</h2>
-<div id="compareOptions"><div class="format-choice"><div class="format-line"><span class="format-title">30 минут</span><b>3&nbsp;500&nbsp;₽</b></div><p class="note">Для семейного портрета или поздравления с тортом.</p></div><div class="format-choice"><div class="format-line"><span class="format-title">1 час</span><b>7&nbsp;000&nbsp;₽</b></div><p class="note">60–80 фотографий. Снимаем один час подряд.</p></div><div class="format-choice"><div class="format-line"><span class="format-title">1,5 часа</span><b>9&nbsp;000&nbsp;₽</b></div><p class="note">90–110 электронных фотографий. Фотограф с вами 3 часа и снимает три раза по 30 минут.</p></div><div class="format-choice"><div class="format-line"><span class="format-title">Весь праздник</span><b>12&nbsp;000&nbsp;₽</b></div><p class="note">Около 5 часов с перерывами. От 130 фотографий и 10 отпечатков на ваш выбор.</p></div></div>
+<div id="compareOptions"><div class="format-choice"><div class="format-line"><span class="format-title">30 минут</span><b>4&nbsp;000&nbsp;₽</b></div><p class="note">Для семейного портрета или поздравления с тортом.</p></div><div class="format-choice"><div class="format-line"><span class="format-title">1 час</span><b>7&nbsp;000&nbsp;₽</b></div><p class="note">60–80 фотографий. Снимаем один час подряд.</p></div><div class="format-choice"><div class="format-line"><span class="format-title">1,5 часа</span><b>9&nbsp;000&nbsp;₽</b></div><p class="note">90–110 электронных фотографий. Фотограф с вами 3 часа и снимает три раза по 30 минут.</p></div><div class="format-choice"><div class="format-line"><span class="format-title">Весь праздник</span><b>12&nbsp;000&nbsp;₽</b></div><p class="note">Около 5 часов с перерывами. От 130 фотографий и 10 отпечатков на ваш выбор.</p></div></div>
 </div></div>
 
   <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" inert="" aria-label="Фотографии праздников в Monkey Park">
