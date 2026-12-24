@@ -1,22 +1,22 @@
 <!DOCTYPE html><html lang="ru"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Фотограф на праздник в Monkey Park · Москва</title>
-  <meta name="description" content="Посмотрите все 42 кадра с праздников в Monkey Park. Выберите съёмку от 7 000 ₽ и уточните дату у менеджера парка.">
+  <title>Monkey Park · Фотосъёмка праздников · Москва</title>
+  <meta name="description" content="42 фотографии с детских праздников в Monkey Park. От 1 часа за 7 000 ₽ до съёмки всего праздника.">
 
   <meta name="robots" content="noindex, noarchive, noimageindex">
 <meta name="referrer" content="no-referrer">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Фотограф на праздник в Monkey Park">
-<meta property="og:description" content="42 кадра с детских праздников в Москве. Съёмка от 7 000 ₽, выбор формата и запись у менеджера.">
+<meta property="og:title" content="Monkey Park · Фотосъёмка праздников · Москва">
+<meta property="og:description" content="42 фотографии с детских праздников в Monkey Park. От 1 часа за 7 000 ₽ до съёмки всего праздника.">
 <meta property="og:url" content="https://pavelgalkin1985-dot.github.io/monkey-park-photo/">
 <meta property="og:image" content="https://pavelgalkin1985-dot.github.io/monkey-park-photo/img/arms-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Мама целует дочку в Monkey Park">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin=""><style>
+<link rel="preload" href="fonts/manrope-all.woff2" as="font" type="font/woff2" crossorigin=""><style>
     :root {
       --bg-paper: #ffffff;
       --bg-subtle: #f6f5f4;
@@ -174,18 +174,6 @@
       display: flex;
       align-items: center;
       gap: 18px;
-    }
-
-    .nav-phone {
-      font-size: 15px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      white-space: nowrap;
-      transition: opacity 160ms ease;
-    }
-
-    .nav-phone:hover {
-      opacity: 0.72;
     }
 
     .pill-btn {
@@ -663,193 +651,7 @@
       width: 100%;
     }
 
-    /* STORY PORTRAIT */
-    .story-portrait {
-      min-height: 680px;
-      height: 88svh;
-      max-height: 860px;
-    }
-
-    .story-portrait .portrait-img {
-      height: 118%;
-      top: -9%;
-      position: relative;
-      object-position: center 32%;
-    }
-
-    .story-content {
-      position: absolute;
-      left: var(--margin);
-      right: var(--margin);
-      bottom: clamp(44px, 7vh, 80px);
-      z-index: 3;
-      max-width: 860px;
-      color: var(--on-photo);
-    }
-
-    .story-heading {
-      font-size: clamp(32px, 4.4vw, 58px);
-      line-height: 1.06;
-      letter-spacing: -0.035em;
-      font-weight: 600;
-      color: var(--on-photo);
-    }
-
-    .story-paragraphs {
-      margin-top: 24px;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-      max-width: 760px;
-      font-size: 16px;
-      line-height: 1.55;
-      color: rgba(255, 255, 255, 0.92);
-    }
-
-    /* MEMORIES PORTRAIT */
-    .memories-section {
-      min-height: 580px;
-      height: 76svh;
-      max-height: 760px;
-    }
-
-    .memories-content {
-      position: absolute;
-      left: var(--margin);
-      right: var(--margin);
-      bottom: clamp(40px, 6vh, 72px);
-      z-index: 3;
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 28px;
-      flex-wrap: wrap;
-    }
-
-    .memories-heading {
-      font-size: clamp(32px, 4.4vw, 56px);
-      line-height: 1.06;
-      letter-spacing: -0.035em;
-      font-weight: 600;
-      color: var(--on-photo);
-      max-width: 720px;
-    }
-
-    /* FOOTER & CONTACTS */
-    .site-footer {
-      background: var(--bg-footer);
-      padding: clamp(56px, 6vw, 96px) 0 clamp(40px, 5vw, 64px);
-      color: var(--ink);
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 1.2fr 1.3fr;
-      gap: 40px;
-      padding-bottom: clamp(48px, 6vw, 84px);
-      border-bottom: 1px solid #d7d5d8;
-    }
-
-    .footer-brand {
-      font-size: 22px;
-      font-weight: 700;
-      letter-spacing: -0.03em;
-    }
-
-    .footer-tagline {
-      margin-top: 12px;
-      max-width: 300px;
-      font-size: 15px;
-      line-height: 1.55;
-      color: var(--muted-desc);
-    }
-
-    .footer-label {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted-desc);
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-big {
-      display: block;
-      font-size: clamp(20px, 2vw, 26px);
-      line-height: 1.25;
-      letter-spacing: -0.02em;
-      font-weight: 600;
-      color: var(--ink);
-      transition: opacity 160ms ease;
-    }
-
-    .footer-contact-big:hover {
-      opacity: 0.65;
-    }
-
-    .footer-contact-sub {
-      display: block;
-      margin-top: 8px;
-      font-size: 16px;
-      font-weight: 500;
-      color: var(--ink-soft);
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-
-    .footer-address {
-      font-size: 16px;
-      line-height: 1.55;
-      color: var(--ink);
-      font-weight: 500;
-    }
-
-    .footer-address-note {
-      margin-top: 8px;
-      font-size: 14px;
-      color: var(--muted-desc);
-    }
-
-    .footer-closing {
-      padding-top: clamp(48px, 6vw, 88px);
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 32px;
-      flex-wrap: wrap;
-    }
-
-    .closing-headline {
-      font-size: clamp(36px, 5.4vw, 72px);
-      line-height: 1.02;
-      letter-spacing: -0.04em;
-      font-weight: 600;
-      color: var(--ink);
-      max-width: 820px;
-    }
-
-    .closing-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .footer-bottom {
-      margin-top: 48px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      font-size: 13px;
-      color: var(--muted-desc);
-    }
-
-    /* Mobile Quick Bottom Bar */
-    .mobile-bar {
-      display: none;
-    }
-
-    /* BOOKING MODAL */
+    /* COMPARISON */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1100,9 +902,7 @@
 
     /* Responsive: Tablet */
     @media (max-width: 1040px) {
-      .nav-phone {
-        display: none;
-      }
+
       .services-grid {
         grid-template-columns: 1fr;
         max-width: 640px;
@@ -1113,9 +913,7 @@
         grid-column: span 6;
         aspect-ratio: 4 / 5;
       }
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
+
       .section-top {
         flex-direction: column;
         align-items: flex-start;
@@ -1184,17 +982,6 @@
         aspect-ratio: 4 / 3;
       }
 
-      .story-paragraphs {
-        grid-template-columns: 1fr;
-        gap: 14px;
-        font-size: 15px;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-      }
-
       .lightbox-nav {
         width: 40px;
         height: 40px;
@@ -1202,43 +989,6 @@
       .lightbox-prev { left: 10px; }
       .lightbox-next { right: 10px; }
 
-      /* Sticky Mobile Quick Bar */
-      .mobile-bar {
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        z-index: 70;
-        background: rgba(255, 255, 255, 0.96);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        border-top: 1px solid var(--rule);
-        display: grid;
-        grid-template-columns: 1fr 1fr 1.2fr;
-        gap: 8px;
-        padding: 10px 14px;
-      }
-
-      .mobile-bar a,
-      .mobile-bar button {
-        min-height: 44px;
-        border-radius: 999px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 14px;
-        font-weight: 600;
-      }
-
-      .mobile-bar-link {
-        background: var(--bg-subtle);
-        color: var(--ink);
-      }
-
-      .mobile-bar-cta {
-        background: var(--btn-bg);
-        color: var(--on-photo);
-      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1250,23 +1000,6 @@
       }
     }
 
-@font-face {
-  font-family: 'Manrope';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 200 800;
-  src: url(fonts/manrope-cyrillic-wght-normal.woff2) format('woff2-variations');
-  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
-}
-
-@font-face {
-  font-family: 'Manrope';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 200 800;
-  src: url(fonts/manrope-latin-wght-normal.woff2) format('woff2-variations');
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
 html { scroll-padding-top: 66px; }
 body.locked { overflow:hidden; }
 [hidden] { display:none!important; }
@@ -1310,8 +1043,7 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
 .lightbox-nav {background:rgba(8,8,8,.58);border:1px solid rgba(255,255,255,.45);}
 .lightbox-nav:hover {background:rgba(8,8,8,.8);}
 .lightbox-img {max-height:calc(100dvh - 162px);max-width:100%;-webkit-user-drag:none;}
-.footer-bottom a {text-decoration:underline;text-underline-offset:4px;}
-.footer-contact-sub {width:fit-content;}
+
 @media(min-width:1041px) and (max-width:1250px) {
   .service-head {align-items:flex-start;flex-direction:column;}
 }
@@ -1333,7 +1065,7 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
   .hero-actions {gap:10px;}
   .gallery-footer {gap:14px;}
   .gallery-footer button,.closing-actions,.closing-actions>* {width:100%;}
-  .mobile-bar {padding-bottom:calc(10px + env(safe-area-inset-bottom));}
+
   body {padding-bottom:calc(68px + env(safe-area-inset-bottom));}
   .modal-backdrop {padding:12px;}
   .modal-panel {padding:26px 20px;}
@@ -1341,7 +1073,7 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
   .modal-close {top:14px;right:14px;}
   .modal-direct {margin-top:14px;}
   .modal-form {margin-top:16px;gap:12px;}
-  .footer-bottom {align-items:flex-start;flex-wrap:wrap;}
+
   .lightbox-backdrop {padding-inline:10px;}
   .story-portrait .portrait-img {object-position:20% 30%;}
   .story-portrait .portrait-scrim-bottom {height:72%;}
@@ -1354,8 +1086,7 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
   .hero-headline {font-size:39px;}
   .site-nav {gap:8px;}
   .service-head {flex-direction:column;gap:6px;}
-  .mobile-bar {padding-inline:8px;gap:6px;}
-  .mobile-bar a {font-size:13px;}
+
   .format-line{font-size:16px;}
   .modal-panel {padding-inline:16px;}
 }
@@ -1404,28 +1135,99 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
  .hero-actions a{width:auto}
  .hero-section{min-height:min(100svh,895px)}
 }
+
+@font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/manrope-all.woff2) format("woff2")}
+body{padding-bottom:0;font-synthesis:none}
+body,button,a{font-family:Manrope,Arial,sans-serif}
+.site-nav .nav-links{display:flex;align-items:center;gap:clamp(16px,2.6vw,40px)}
+.nav-link,.site-nav .pill-btn{font-weight:650;font-size:15px;letter-spacing:-.015em}
+.site-nav .pill-btn{padding-inline:24px}
+.hero-section .hero-portrait-img{object-position:46% 9%}
+.hero-section .portrait-scrim-top{background:linear-gradient(180deg,rgba(0,0,0,.6),transparent)}
+.hero-eyebrow,.section-kicker{font-size:12px;font-weight:700;letter-spacing:.095em}
+.section-kicker{color:#62605e}
+.section-title,.hero-headline{font-weight:620;letter-spacing:-.045em}
+.section-lead,.service-desc,.service-list,.note{font-size:16px;line-height:1.52;letter-spacing:-.012em;color:#464442}
+.service-list{color:#151412;gap:8px;font-size:15px;flex:0 0 auto}
+.service-desc{flex:1 0 auto}
+.service-body{padding:clamp(20px,1.85vw,30px)}
+.services-grid{gap:clamp(16px,1.55vw,26px)}
+.services-grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.service-card{border:0}
+.service-photo-frame{aspect-ratio:5/4}
+.service-photo[data-img="39"]{object-position:50% 29%}
+.service-photo[data-img="2"]{object-position:50% 40%}
+.service-head{gap:8px;align-items:baseline}
+.service-title,.service-price{font-size:clamp(21px,1.82vw,30px);letter-spacing:-.035em;line-height:1.16;font-weight:650}
+.service-price{font-weight:750;font-variant-numeric:tabular-nums}
+.services-grid.four .service-head{flex-direction:column}
+.services-grid.four .service-title{font-size:21px}
+.services-grid.four .service-price{font-size:28px}
+.format-choice{padding:16px 0}
+.format-choice:last-child{border-bottom:none;padding-bottom:0}
+.format-choice:hover .format-title{text-decoration:none}
+.format-line{font-size:19px;line-height:1.25}
+.note{font-size:15px}
+#compareOptionsModal .modal-panel{max-width:555px}
+.portfolio-end{display:flex;align-items:center;justify-content:space-between;padding:26px var(--margin) calc(26px + env(safe-area-inset-bottom));font-size:14px;font-weight:650}
+.portfolio-end a{padding:9px 0}
+.portfolio-end a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero-actions a,.gallery-footer button,.text-action{font-weight:650}
+@media(min-width:751px){
+  .hero-section{min-height:max(650px,calc(26vw + 312px),42vw)}
+  .hero-headline{line-height:1.1}
+  .hero-content{bottom:clamp(26px,4.5vh,46px)}
+  .hero-section .portrait-scrim-bottom{height:53%}
+}
+@media(max-width:1199px){
+  .services-grid.four{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+  .services-grid.four .service-head{flex-direction:row}
+  .services-grid.four .service-price,.services-grid.four .service-title{font-size:23px}
+}
+@media(min-width:751px) and (max-width:1040px){
+  .services-grid:not(.four){max-width:none;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .services-grid:not(.four) .service-head{flex-direction:column}
+  .service-body{padding:18px}
+  .service-desc,.service-list{font-size:15px}
+}
+@media(max-width:750px){
+  .site-nav,.site-nav.is-scrolled{gap:8px;padding:10px var(--margin)}
+  .site-nav .nav-links{gap:14px}
+  .nav-count{display:none}
+  .site-nav .nav-link,.site-nav .pill-btn{font-size:14px;min-height:38px}
+  .site-nav .pill-btn{padding:8px 17px}
+  .hero-section .hero-portrait-img{object-position:46% 10%}
+  .hero-section{min-height:min(100svh,calc(109vw + 350px));padding-bottom:env(safe-area-inset-bottom)}
+  .hero-content{margin-top:min(83vw,530px)}
+  .hero-eyebrow,.section-kicker{font-size:11px;letter-spacing:.07em}
+  .gallery-section,.services-section{padding:52px 0}
+  .section-top{gap:16px;padding-bottom:22px}
+  .gallery-grid,.services-grid{margin-top:24px}
+  .services-grid,.services-grid.four{grid-template-columns:1fr;gap:22px}
+  .service-photo-frame{aspect-ratio:1.55}
+  .service-body{padding:22px}
+  .service-head,.services-grid.four .service-head{flex-direction:row;gap:8px}
+  .service-head .service-price,.service-head .service-title,.services-grid.four .service-head>*{font-size:clamp(20px,5.65vw,25px)}
+  .service-desc{margin-top:12px}
+  .service-list{margin-top:16px;padding-top:15px}
+  .portfolio-end{font-size:13px}
+}
+@media(max-width:370px){
+ .site-nav .nav-links{gap:9px}
+ .site-nav .pill-btn{padding-inline:12px}
+ .site-nav .logo{font-size:15px}
+ .service-head,.services-grid.four .service-head{flex-direction:column}
+ .format-line{font-size:16px}
+ .note{font-size:14px}
+ .hero-section .hero-eyebrow{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-  <!-- TOP NAVIGATION -->
-  <nav class="site-nav" id="siteNav" aria-label="Основная навигация">
-    <div class="nav-left">
-      <a href="#top" class="logo">MONKEY PARK</a>
-      <div class="nav-links">
-        <a href="#gallery" class="nav-link">Галерея <span class="nav-count">42</span></a>
-        <a href="#services" class="nav-link">Цены</a>
-        <a href="#about" class="nav-link">О съёмке</a>
-        <a href="#contacts" class="nav-link">Контакты</a>
-      </div>
-    </div>
-    <div class="nav-right">
-      <a href="tel:+79255959055" class="nav-phone">+7 925 595-90-55</a>
-      <button type="button" class="pill-btn" data-open-booking="">Записаться</button>
-    </div>
-  </nav>
+  <nav class="site-nav" id="siteNav" aria-label="Основная навигация"><a href="#top" class="logo">MONKEY PARK</a><div class="nav-links"><a href="#gallery" class="nav-link">Галерея <span class="nav-count">42</span></a><a href="#services" class="pill-btn">Цены</a></div></nav>
 
-  <!-- HERO -->
   <header class="portrait-section hero-section" id="top">
     <div class="portrait-media">
       <picture><source media="(max-width:750px)" srcset="img/arms-900.webp"><img class="portrait-img hero-portrait-img" src="img/arms-1280.webp" alt="Мама обнимает и целует улыбающуюся дочку" fetchpriority="high" data-img="32" width="1280" height="853"></picture>
@@ -1448,7 +1250,7 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
   </header>
 
   <main>
-    <!-- GALLERY (42 PHOTOS) -->
+
     <section class="gallery-section" id="gallery">
       <div class="container">
         <div class="section-top">
@@ -1456,11 +1258,11 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
             <div class="section-kicker">Портфолио · 42 фотографии</div>
             <h2 class="section-title">Праздник в кадрах</h2>
           </div>
-          <p class="section-lead">Откройте любой снимок и листайте галерею. Здесь и первые дни рождения, и шумные школьные компании.</p>
+          <p class="section-lead">От тихого «Загадай желание» до прыжка всей компанией. Откройте любой кадр, чтобы полистать фотографии.</p>
         </div>
 
         <div class="gallery-grid" id="galleryGrid"><button type="button" class="gallery-card is-wide" data-photo="0" aria-label="Открыть фото 1 из 42. Ребята выдувают густое облако на научном шоу" style="--subject:48% 15%"><img data-img="1" src="img/cloud-480.webp" width="480" height="320" alt="Ребята выдувают густое облако на научном шоу" srcset="img/cloud-480.webp 480w, img/cloud-900.webp 900w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">01</span></button>
-<button type="button" class="gallery-card is-wide" data-photo="1" aria-label="Открыть фото 2 из 42. Мама обнимает и целует улыбающуюся дочку" style="--subject:48% 50%"><img data-img="32" src="img/arms-480.webp" width="480" height="320" alt="Мама обнимает и целует улыбающуюся дочку" srcset="img/arms-480.webp 480w, img/arms-900.webp 900w, img/arms-1280.webp 1280w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">02</span></button>
+<button type="button" class="gallery-card is-wide" data-photo="1" aria-label="Открыть фото 2 из 42. Мама, папа и двое сыновей в бассейне с синими шариками" style="--subject:39% 45%"><img data-img="41" src="img/family-day-480.webp" width="480" height="320" alt="Мама, папа и двое сыновей в бассейне с синими шариками" srcset="img/family-day-480.webp 480w, img/family-day-1080.webp 1080w, img/family-day-1440.webp 1440w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">02</span></button>
 <button type="button" class="gallery-card is-tall" data-photo="2" aria-label="Открыть фото 3 из 42. Мальчик смеётся в бассейне с разноцветными шариками" style="--subject:46% 32%"><img data-img="7" src="img/play-480.webp" width="480" height="672" alt="Мальчик смеётся в бассейне с разноцветными шариками" loading="lazy" decoding="async"><span class="gallery-card-num">03</span></button>
 <button type="button" class="gallery-card is-tall" data-photo="3" aria-label="Открыть фото 4 из 42. Девочка сидит внутри огромного мыльного пузыря" style="--subject:center"><img data-img="30" src="img/bubble-480.webp" width="480" height="672" alt="Девочка сидит внутри огромного мыльного пузыря" loading="lazy" decoding="async"><span class="gallery-card-num">04</span></button>
 <button type="button" class="gallery-card is-tall" data-photo="4" aria-label="Открыть фото 5 из 42. Девочка в розовых шортах делает шпагат в прыжке на батуте" style="--subject:50% 25%"><img data-img="3" src="img/jump-480.webp" width="480" height="672" alt="Девочка в розовых шортах делает шпагат в прыжке на батуте" loading="lazy" decoding="async"><span class="gallery-card-num">05</span></button>
@@ -1500,7 +1302,7 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
 <button type="button" class="gallery-card is-wide is-hidden" data-photo="38" aria-label="Открыть фото 39 из 42. Семья с двумя детьми среди цветных шариков" style="--subject:center"><img data-img="25" src="img/pool-480.webp" width="480" height="343" alt="Семья с двумя детьми среди цветных шариков" srcset="img/pool-480.webp 480w, img/pool-1440.webp 1440w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">39</span></button>
 <button type="button" class="gallery-card is-wide is-hidden" data-photo="39" aria-label="Открыть фото 40 из 42. Гостьи позируют вместе на мягкой площадке" style="--subject:center"><img data-img="31" src="img/guests-480.webp" width="480" height="343" alt="Гостьи позируют вместе на мягкой площадке" srcset="img/guests-480.webp 480w, img/guests-1440.webp 1440w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">40</span></button>
 <button type="button" class="gallery-card is-wide is-hidden" data-photo="40" aria-label="Открыть фото 41 из 42. Родители целуют дочку с праздничным тортом в руках" style="--subject:46% 24%"><img data-img="0" src="img/together-480.webp" width="480" height="372" alt="Родители целуют дочку с праздничным тортом в руках" srcset="img/together-480.webp 480w, img/together-1440.webp 1440w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">41</span></button>
-<button type="button" class="gallery-card is-wide is-hidden" data-photo="41" aria-label="Открыть фото 42 из 42. Мама, папа и двое сыновей в бассейне с синими шариками" style="--subject:39% 45%"><img data-img="41" src="img/family-day-480.webp" width="480" height="320" alt="Мама, папа и двое сыновей в бассейне с синими шариками" srcset="img/family-day-480.webp 480w, img/family-day-1080.webp 1080w, img/family-day-1440.webp 1440w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">42</span></button>
+<button type="button" class="gallery-card is-wide is-hidden" data-photo="41" aria-label="Открыть фото 42 из 42. Мама обнимает и целует улыбающуюся дочку" style="--subject:48% 50%"><img data-img="32" src="img/arms-480.webp" width="480" height="320" alt="Мама обнимает и целует улыбающуюся дочку" srcset="img/arms-480.webp 480w, img/arms-900.webp 900w, img/arms-1280.webp 1280w" sizes="(max-width:1040px) 94vw, 46vw" loading="lazy" decoding="async"><span class="gallery-card-num">42</span></button>
 </div>
 
         <div class="gallery-footer">
@@ -1510,143 +1312,55 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
       </div>
     </section>
 
-    <!-- SERVICES & PRICING -->
     <section class="services-section" id="services">
       <div class="container">
         <div class="section-top">
           <div>
-            <div class="section-kicker">Форматы и стоимость</div>
-            <h2 class="section-title">Сколько времени снимать?</h2>
+            <div class="section-kicker">Фотосъёмка в Monkey Park</div>
+            <h2 class="section-title">Форматы и цены</h2>
           </div>
-          <p class="section-lead">Сверьтесь с расписанием праздника.<br><button type="button" class="text-action" data-compare="">Сравнить три варианта</button></p>
+          <p class="section-lead"><button type="button" class="text-action" data-compare="">Сравнить три варианта</button></p>
         </div>
 
-        <div class="services-grid">
-          <!-- Tariff 1 -->
-          <article class="service-card">
-            <div class="service-photo-frame" data-photo="33" tabindex="0" role="button" aria-label="Открыть фото. Девочка с косичками задувает свечи на шоколадном торте">
-              <img class="service-photo" src="img/candles-480.webp" alt="Девочка с косичками задувает свечи на шоколадном торте" loading="lazy" decoding="async" data-img="2" width="480" height="621" srcset="img/candles-480.webp 480w, img/candles-900.webp 900w, img/candles-1440.webp 1159w" sizes="(max-width: 750px) 94vw, (max-width: 1040px) 640px, 31vw">
-            </div>
+        <div class="services-grid"><article class="service-card">
+            <div class="service-photo-frame" data-photo="33" tabindex="0" role="button" aria-label="Открыть фото. Девочка с косичками задувает свечи на шоколадном торте"><img data-img="2" src="img/candles-480.webp" width="480" height="621" alt="Девочка с косичками задувает свечи на шоколадном торте" loading="lazy" decoding="async" class="service-photo" srcset="img/candles-480.webp 480w, img/candles-900.webp 900w" sizes="(max-width:750px) 94vw, (max-width:1199px) 46vw, 30vw"></div>
             <div class="service-body">
               <div class="service-head">
                 <h3 class="service-title">1 час</h3>
                 <div class="service-price">7&nbsp;000&nbsp;₽</div>
               </div>
-              <p class="service-desc">Если хочется сохранить один эпизод целиком. Например, шоу с друзьями или поздравления с тортом.</p>
-              <ul class="service-list"><li><strong>60–80 фотографий</strong></li><li>Один час подряд, без разбивки</li></ul>
-              <button type="button" class="btn-dark service-cta" data-open-booking="0" aria-label="Выбрать съёмку — 1 час за 7&nbsp;000&nbsp;₽">Выбрать съёмку</button>
-            </div>
-          </article>
+              <p class="service-desc">Снимем целую программу от первого знакомства с ведущим до общего фото с друзьями.</p>
+              <ul class="service-list"><li><strong>60–80 фотографий</strong></li><li>Один час подряд, без перерывов</li></ul>
 
-          <!-- Tariff 2 -->
-          <article class="service-card">
-            <div class="service-photo-frame" data-photo="2" tabindex="0" role="button" aria-label="Открыть фото. Мальчик смеётся в бассейне с разноцветными шариками">
-              <span class="service-badge">Для шоу и торта</span>
-              <img class="service-photo" src="img/play-480.webp" alt="Мальчик смеётся в бассейне с разноцветными шариками" loading="lazy" decoding="async" data-img="7" width="480" height="672" srcset="img/play-480.webp 480w, img/play-900.webp 900w, img/play-1440.webp 1071w" sizes="(max-width: 750px) 94vw, (max-width: 1040px) 640px, 31vw">
             </div>
+          </article><article class="service-card">
+            <div class="service-photo-frame" data-photo="2" tabindex="0" role="button" aria-label="Открыть фото. Мальчик смеётся в бассейне с разноцветными шариками"><img data-img="7" src="img/play-480.webp" width="480" height="672" alt="Мальчик смеётся в бассейне с разноцветными шариками" loading="lazy" decoding="async" class="service-photo" srcset="img/play-480.webp 480w, img/play-900.webp 900w" sizes="(max-width:750px) 94vw, (max-width:1199px) 46vw, 30vw"></div>
             <div class="service-body">
               <div class="service-head">
                 <h3 class="service-title">1,5 часа</h3>
                 <div class="service-price">9&nbsp;000&nbsp;₽</div>
               </div>
-              <p class="service-desc">Шоу в начале, а торт через два часа? Успеем снять и то и другое, а между ними собрать друзей для портретов.</p>
-              <ul class="service-list"><li><strong>90–110 фото</strong> в электронном виде</li><li>Фотограф с вами <strong>3 часа</strong></li><li>Снимаем <strong>3 раза по 30 минут</strong></li></ul>
-              <button type="button" class="btn-dark service-cta" data-open-booking="1" aria-label="Выбрать съёмку — 1,5 часа за 9&nbsp;000&nbsp;₽">Выбрать съёмку</button>
-            </div>
-          </article>
+              <p class="service-desc">Шоу в начале, а торт через два часа? Снимем оба события и успеем сделать портреты в перерыве.</p>
+              <ul class="service-list"><li><strong>90–110 электронных фотографий</strong></li><li>Фотограф с вами 3 часа</li><li>Три съёмки по 30 минут</li></ul>
 
-          <!-- Tariff 3 -->
-          <article class="service-card">
-            <div class="service-photo-frame" data-photo="19" tabindex="0" role="button" aria-label="Открыть фото. Мама целует именинницу под розовым шаром в форме девятки">
-              <span class="service-badge">10 фото в печати</span>
-              <img class="service-photo" src="img/nine-480.webp" alt="Мама целует именинницу под розовым шаром в форме девятки" loading="lazy" decoding="async" data-img="4" width="480" height="671" srcset="img/nine-480.webp 480w, img/nine-900.webp 900w, img/nine-1440.webp 1071w" sizes="(max-width: 750px) 94vw, (max-width: 1040px) 640px, 31vw">
             </div>
+          </article><article class="service-card">
+            <div class="service-photo-frame" data-photo="19" tabindex="0" role="button" aria-label="Открыть фото. Мама целует именинницу под розовым шаром в форме девятки"><img data-img="4" src="img/nine-480.webp" width="480" height="671" alt="Мама целует именинницу под розовым шаром в форме девятки" loading="lazy" decoding="async" class="service-photo" srcset="img/nine-480.webp 480w, img/nine-900.webp 900w" sizes="(max-width:750px) 94vw, (max-width:1199px) 46vw, 30vw"></div>
             <div class="service-body">
               <div class="service-head">
                 <h3 class="service-title">Весь праздник</h3>
                 <div class="service-price">12&nbsp;000&nbsp;₽</div>
               </div>
-              <p class="service-desc">Снимем каждую программу, игры в перерывах и семейные объятия. Останется время на общие фото со всеми гостями.</p>
-              <ul class="service-list"><li><strong>От 130 фотографий</strong></li><li>Около <strong>5 часов</strong> с перерывами</li><li><strong>10 фото на ваш выбор</strong> напечатаем без доплаты</li></ul>
-              <button type="button" class="btn-dark service-cta" data-open-booking="2" aria-label="Выбрать съёмку — Весь праздник за 12&nbsp;000&nbsp;₽">Выбрать съёмку</button>
+              <p class="service-desc">Снимем каждую программу, игры между ними и семейные объятия. Соберём всех гостей для общего портрета.</p>
+              <ul class="service-list"><li><strong>От 130 фотографий</strong></li><li>Около 5 часов с перерывами</li><li><strong>10 отпечатков</strong> на ваш выбор входят в стоимость</li></ul>
+
             </div>
-          </article>
-        </div>
+          </article></div>
       </div>
     </section>
 
-    <!-- STORY -->
-    <section class="portrait-section story-portrait" id="about">
-      <div class="portrait-media">
-        <img class="portrait-img story-parallax-img" src="img/cloud-900.webp" alt="Ребята выдувают густое облако на научном шоу" loading="lazy" decoding="async" data-img="1" width="900" height="600" srcset="img/cloud-900.webp 900w, img/cloud-1680.webp 1680w" sizes="100vw">
-      </div>
-      <div class="portrait-scrim-bottom"></div>
+  </main><footer class="portfolio-end"><span>Monkey Park · Москва</span><a href="#top">Наверх ↑</a></footer>
 
-      <div class="story-content">
-        <h2 class="story-heading">За секунду до «Ух ты!»</h2>
-        <div class="story-paragraphs"><p>Все тянутся поближе, чтобы заглянуть в стаканчик. Ещё мгновение, и за облаком уже не видно стола.</p><p>Смотрите шоу вместе. Мы успеем снять и этот серьёзный взгляд, и смех, который раздастся следом.</p></div>
-      </div>
-    </section>
-
-    <!-- MEMORIES -->
-    <section class="portrait-section memories-section">
-      <div class="portrait-media">
-        <img class="portrait-img" src="img/hide-900.webp" alt="Мальчик в оранжевой футболке выглядывает из лабиринта" loading="lazy" decoding="async" data-img="5" width="900" height="643" srcset="img/hide-900.webp 900w, img/hide-1680.webp 1680w" sizes="100vw">
-      </div>
-      <div class="portrait-scrim-bottom"></div>
-
-      <div class="memories-content">
-        <h2 class="memories-heading">«Мам, смотри, где я!»</h2>
-        <button type="button" class="btn-primary-light" data-open-booking="">Записаться на съёмку</button>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER & CONTACTS -->
-  <footer class="site-footer" id="contacts">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-brand">MONKEY PARK</div>
-          <p class="footer-tagline">Фотосъёмка детских праздников в Москве</p>
-        </div>
-
-        <div>
-          <div class="footer-label">Запись через менеджера</div>
-          <a href="tel:+79255959055" class="footer-contact-big">+7 925 595-90-55</a>
-          <a href="mailto:info@monkeypark.ru?subject=%D0%A4%D0%BE%D1%82%D0%BE%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D0%B0%20%D0%B2%20Monkey%20Park" class="footer-contact-sub">info@monkeypark.ru</a><a href="https://vk.me/monkeypark_msk" class="footer-contact-sub" target="_blank" rel="noopener noreferrer">Написать ВКонтакте</a>
-        </div>
-
-        <div>
-          <div class="footer-label">Адрес парка</div>
-          <div class="footer-address">Москва, ул. Поречная, 10, ТРК MARi, 2-й этаж</div>
-          <div class="footer-address-note"><a href="https://monkeypark.ru/" class="text-action" target="_blank" rel="noopener noreferrer">Сайт парка</a></div>
-        </div>
-      </div>
-
-      <div class="footer-closing">
-        <div class="closing-headline">Когда у вас<br>праздник?</div>
-        <div class="closing-actions">
-          <a href="tel:+79255959055" class="btn-dark">Позвонить менеджеру</a>
-          <a href="https://vk.me/monkeypark_msk" target="_blank" rel="noopener noreferrer" class="btn-outline-dark">Написать ВКонтакте</a>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>© Monkey Park, Москва</span>
-        <a download="" href="Monkey-Park-Photo.pdf">Скачать прайс (PDF)</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- MOBILE QUICK BAR -->
-  <div class="mobile-bar" aria-label="Быстрые действия" role="navigation">
-    <a href="#gallery" class="mobile-bar-link">Галерея</a>
-    <a href="#services" class="mobile-bar-link">Цены</a>
-    <a href="#contacts" class="mobile-bar-cta">Контакты</a>
-  </div>
-
-  <!-- BOOKING MODAL -->
   <div class="modal-backdrop" id="compareOptionsModal" role="dialog" aria-modal="true" aria-labelledby="comparisonTitle" aria-hidden="true" inert="">
 <div class="modal-panel"><button type="button" class="modal-close" aria-label="Закрыть сравнение">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1655,37 +1369,9 @@ a:focus-visible,button:focus-visible,[tabindex="0"]:focus-visible {outline: 3px 
         </svg>
       </button>
 <h2 class="modal-title" id="comparisonTitle">Форматы съёмки</h2>
-<div id="compareOptions"><button class="format-choice" data-open-booking="0" type="button">
-<span class="format-line"><span class="format-title">1 час</span><b>7&nbsp;000&nbsp;₽ ↗</b></span><span class="note">60–80 фотографий. Снимаем один час подряд, без разбивки.</span></button><button class="format-choice" data-open-booking="1" type="button">
-<span class="format-line"><span class="format-title">1,5 часа</span><b>9&nbsp;000&nbsp;₽ ↗</b></span><span class="note">90–110 электронных фото. Фотограф с вами 3 часа и снимает три раза по 30 минут.</span></button><button class="format-choice" data-open-booking="2" type="button">
-<span class="format-line"><span class="format-title">Весь праздник</span><b>12&nbsp;000&nbsp;₽ ↗</b></span><span class="note">Около 5 часов с перерывами. От 130 фотографий и 10 отпечатков на ваш выбор.</span></button></div>
-<a class="btn-dark service-cta" href="tel:+79255959055">Позвонить менеджеру</a></div></div><div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true" inert="">
-    <div class="modal-panel">
-      <button type="button" class="modal-close" id="closeModal" aria-label="Закрыть">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="18" y1="6" x2="6" y2="18"></line>
-          <line x1="6" y1="6" x2="18" y2="18"></line>
-        </svg>
-      </button>
+<div id="compareOptions"><div class="format-choice"><div class="format-line"><span class="format-title">1 час</span><b>7&nbsp;000&nbsp;₽</b></div><p class="note">60–80 фотографий. Снимаем один час подряд.</p></div><div class="format-choice"><div class="format-line"><span class="format-title">1,5 часа</span><b>9&nbsp;000&nbsp;₽</b></div><p class="note">90–110 электронных фотографий. Фотограф с вами 3 часа и снимает три раза по 30 минут.</p></div><div class="format-choice"><div class="format-line"><span class="format-title">Весь праздник</span><b>12&nbsp;000&nbsp;₽</b></div><p class="note">Около 5 часов с перерывами. От 130 фотографий и 10 отпечатков на ваш выбор.</p></div></div>
+</div></div>
 
-      <h3 class="modal-title" id="modalTitle">Запись на съёмку</h3>
-      <p class="modal-subtitle">Уточните у менеджера, свободен ли фотограф в день вашего праздника.</p>
-
-      <div class="modal-direct"><a href="tel:+79255959055"><strong>+7 925 595-90-55</strong></a><a href="mailto:info@monkeypark.ru?subject=%D0%A4%D0%BE%D1%82%D0%BE%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D0%B0%20%D0%B2%20Monkey%20Park" id="mailLink" class="text-action">info@monkeypark.ru</a></div>
-
-      <form class="modal-form" id="bookingForm">
-<div class="form-field"><label class="form-label" for="bookingFormat">Какую съёмку хотите?</label>
-<select class="form-select" id="bookingFormat">
-<option value="help">Помогите выбрать</option><option value="0">1 час — 7&nbsp;000&nbsp;₽</option><option value="1">1,5 часа — 9&nbsp;000&nbsp;₽</option><option value="2">Весь праздник — 12&nbsp;000&nbsp;₽</option></select>
-<div class="note" id="details" aria-live="polite"></div></div>
-<div class="form-field"><label class="form-label" for="bookingDate">Дата праздника, если уже известна</label><input class="form-input" id="bookingDate" type="date"></div>
-<button id="copyText" type="submit" class="text-action">Скопировать текст для чата</button><p class="note" id="copyStatus" aria-live="polite" hidden=""></p>
-<a class="btn-dark" href="https://vk.me/monkeypark_msk" target="_blank" rel="noopener noreferrer">Написать ВКонтакте</a></form>
-
-    </div>
-  </div>
-
-  <!-- GALLERY LIGHTBOX -->
   <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" inert="" aria-label="Фотографии праздников в Monkey Park">
     <div class="lightbox-top">
       <span class="lightbox-counter" id="lightboxCounter" aria-live="polite">1 / 42</span>
@@ -1724,9 +1410,9 @@ const gallery = [
     "label": "Как это работает?"
   },
   {
-    "src": "img/arms-1280.webp",
-    "alt": "Мама обнимает и целует улыбающуюся дочку",
-    "label": "На маминых руках"
+    "src": "img/family-day-2160.webp",
+    "alt": "Мама, папа и двое сыновей в бассейне с синими шариками",
+    "label": "Всей семьёй"
   },
   {
     "src": "img/play-1440.webp",
@@ -1924,16 +1610,15 @@ const gallery = [
     "label": "Поцелуй с двух сторон"
   },
   {
-    "src": "img/family-day-2160.webp",
-    "alt": "Мама, папа и двое сыновей в бассейне с синими шариками",
-    "label": "Всей семьёй"
+    "src": "img/arms-1280.webp",
+    "alt": "Мама обнимает и целует улыбающуюся дочку",
+    "label": "На маминых руках"
   }
 ];
-const packages = [{"title":"1 час","price":"7 000 ₽","info":"60–80 фотографий. Снимаем один час подряд, без разбивки."},{"title":"1,5 часа","price":"9 000 ₽","info":"90–110 электронных фото. Фотограф с вами 3 часа и снимает три раза по 30 минут."},{"title":"Весь праздник","price":"12 000 ₽","info":"Около 5 часов с перерывами. От 130 фотографий и 10 отпечатков на ваш выбор."}];
 const $=id=>document.getElementById(id);
-const nav=$('siteNav'), modal=$('bookingModal'), choices=$('compareOptionsModal'), lightbox=$('lightbox');
+const nav=$('siteNav'), choices=$('compareOptionsModal'), lightbox=$('lightbox');
 const noMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const background=document.querySelectorAll('body > nav, body > header, body > main, body > footer, .mobile-bar');
+const background=document.querySelectorAll('body > nav, body > header, body > main, body > footer');
 const updateNav=()=>nav.classList.toggle('is-scrolled',window.scrollY>40);
 updateNav();
 window.addEventListener('scroll',updateNav,{passive:true});
@@ -1941,18 +1626,7 @@ if(!noMotion){
   const root=document.documentElement;
   root.classList.add('js-motion');
   requestAnimationFrame(()=>requestAnimationFrame(()=>root.classList.add('is-loaded')));
-  const story=document.querySelector('.story-portrait'),pic=story.querySelector('img');
-  let ticking=false;
-  function parallax(){
-    const box=story.getBoundingClientRect();
-    if(box.bottom>0&&box.top<innerHeight){
-      const progress=(innerHeight-box.top)/(innerHeight+box.height);
-      pic.style.transform='translate3d(0,'+((progress-.5)*80).toFixed(1)+'px,0)';
-    }
-    ticking=false;
-  }
-  window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(parallax)}},{passive:true});
-  parallax();
+
 }
 let active=null,trigger=null,index=0,touch=null;
 function hide(panel){
@@ -1983,7 +1657,7 @@ function close(){
   hide(previous);
   touch=null;
 }
-[choices,modal,lightbox].forEach(panel=>{
+[choices,lightbox].forEach(panel=>{
   panel.querySelector('.modal-close,.lightbox-close').addEventListener('click',close);
   panel.addEventListener('click',e=>{if(e.target===panel)close();});
 });
@@ -2033,46 +1707,7 @@ lightbox.addEventListener('touchend',e=>{
   touch=null;
   if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4)slide(index+(dx<0?1:-1));
 },{passive:true});
-const form=$('bookingForm'), format=$('bookingFormat'),date=$('bookingDate'),mail=$('mailLink'),status=$('copyStatus');
-const baseMail=mail.href;
-let draft='';
-function update(){
-  const pkg=packages[format.value];
-  const day=date.value&&date.validity.valid?date.value.split('-').reverse().join('.'):'';
-  const selected=pkg?' Выбрали вариант «'+pkg.title+'» за '+pkg.price+'.':' Помогите, пожалуйста, выбрать формат.';
-  draft='Здравствуйте! Хотим заказать фотосъёмку в Monkey Park'+(day?' на '+day:'')+'.'+selected+(day?' Свободен ли фотограф в этот день?':' Как согласовать дату?');
-  mail.href=baseMail+'&body='+encodeURIComponent(draft);
-  $('details').textContent=pkg?pkg.info:'Расскажите менеджеру, когда начинается шоу и во сколько вынесут торт.';
-  status.hidden=true;
-  $('copyText').textContent='Скопировать текст для чата';
-}
-document.querySelectorAll('[data-compare]').forEach(b=>b.addEventListener('click',()=>show(choices,b)));
-document.querySelectorAll('[data-open-booking]').forEach(b=>b.addEventListener('click',()=>{
-  format.value=b.dataset.openBooking||'help';
-  const d=new Date();
-  date.min=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
-  update();show(modal,b);
-}));
-format.addEventListener('change',update);
-date.addEventListener('input',update);
-mail.addEventListener('click',e=>{if(!date.reportValidity())e.preventDefault()});
-form.addEventListener('submit',async e=>{
-  e.preventDefault();
-  const text=draft;
-  let done=false;
-  try{await navigator.clipboard.writeText(text);done=true;}catch{}
-  if(active!==modal||text!==draft)return;
-  status.hidden=false;
-  if(done){
-    $('copyText').textContent='Сообщение скопировано';
-    status.textContent='Вставьте текст в чат с менеджером и отправьте.';
-  } else {
-    status.textContent=text;
-    const range=document.createRange();range.selectNodeContents(status);
-    const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
-    $('copyText').textContent='Выделить сообщение';
-  }
-});
+document.querySelectorAll('[data-compare]').forEach(btn=>btn.addEventListener('click',()=>show(choices,btn)));
 document.addEventListener('keydown',e=>{
   if(!active)return;
   if(e.key==='Escape'){close();return;}
